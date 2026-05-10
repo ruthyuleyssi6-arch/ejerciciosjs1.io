@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ejercicios de JavaScript</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#ej1">Ejercicio 1</a></li>
+            <li><a href="#ej2">Ejercicio 2</a></li>
+            <li><a href="#ej3">Ejercicio 3</a></li>
+            <li><a href="#ej4">Ejercicio 4</a></li>
+            <li><a href="#ej5">Ejercicio 5</a></li>
+            <li><a href="#ej6">Ejercicio 6</a></li>
+            <li><a href="#ej7">Ejercicio 7</a></li>
+            <li><a href="#ej8">Ejercicio 8</a></li>
+            <li><a href="#ej9">Ejercicio 9</a></li>
+            <li><a href="#ej10">Ejercicio 10</a></li>
+        </ul>
+    </nav>
+
+    <!-- EJERCICIO 1 -->
+    <section id="ej1">
+        <h2>1. Suma de dos números</h2>
+        <p>La suma de 15 + 8 es:</p>
+
+        <p id="resultado1"></p>
+
+        <script>
+            let num1 = 15;
+            let num2 = 8;
+            let suma = num1 + num2;
+
+            document.getElementById("resultado1").innerHTML = suma;
+        </script>
+    </section>
+
+    <!-- EJERCICIO 2 -->
+    <section id="ej2">
+        <h2>2. Número par o impar</h2>
+        <p>El número 12 es:</p>
+
+        <p id="resultado2"></p>
+
+        <script>
+            let numero = 12;
+
+            if(numero % 2 == 0){
+                document.getElementById("resultado2").innerHTML = "Par";
+            } else {
+                document.getElementById("resultado2").innerHTML = "Impar";
+            }
+        </script>
+    </section>
+
+    <!-- EJERCICIO 3 -->
+    <section id="ej3">
+        <h2>3. Promedio de tres notas</h2>
+        <p>Las notas son 14, 16 y 18.</p>
+
+        <p id="resultado3"></p>
+
+        <script>
+            let n1 = 14;
+            let n2 = 16;
+            let n3 = 18;
+
+            let promedio = (n1 + n2 + n3) / 3;
+
+            document.getElementById("resultado3").innerHTML =
+            "El promedio es: " + promedio;
+        </script>
+    </section>
+
+    <!-- EJERCICIO 4 -->
+    <section id="ej4">
+        <h2>4. Mayor o menor de edad</h2>
+
+        <p>Edad ingresada: 20</p>
+
+        <p id="resultado4"></p>
+
+        <script>
+            let edad = 20;
+
+            if(edad >= 18){
+                document.getElementById("resultado4").innerHTML =
+                "Resultado: Mayor de edad";
+            } else {
+                document.getElementById("resultado4").innerHTML =
+                "Resultado: Menor de edad";
+            }
+        </script>
+    </section>
+
+    <!-- EJERCICIO 5 -->
+    <section id="ej5">
+        <h2>5. Área de un rectángulo</h2>
+
+        <p id="resultado5"></p>
+
+        <script src="ejercicio5.js"></script>
+    </section>
+
+    <!-- EJERCICIO 6 -->
+    <section id="ej6">
+        <h2>6. Celsius a Fahrenheit</h2>
+
+        <p id="resultado6"></p>
+
+        <script src="ejercicio6.js"></script>
+    </section>
+
+    <!-- EJERCICIO 7 -->
+    <section id="ej7">
+        <h2>7. Descuento de producto</h2>
+
+        <p id="resultado7"></p>
+
+        <script src="ejercicio7.js"></script>
+    </section>
+
+    <!-- EJERCICIO 8 -->
+    <section id="ej8">
+        <h2>8. Tabla de multiplicar</h2>
+
+        <div id="resultado8"></div>
+
+        <script src="ejercicio8.js"></script>
+    </section>
+
+    <!-- EJERCICIO 9 -->
+    <section id="ej9">
+        <h2>9. Contar números pares</h2>
+
+        <p id="resultado9"></p>
+
+        <script src="ejercicio9.js"></script>
+    </section>
+
+    <!-- EJERCICIO 10 -->
+    <section id="ej10">
+        <h2>10. Nivel de rendimiento</h2>
+
+        <p id="resultado10"></p>
+
+        <script src="ejercicio10.js"></script>
+    </section>
+
+</body>
+</html>
